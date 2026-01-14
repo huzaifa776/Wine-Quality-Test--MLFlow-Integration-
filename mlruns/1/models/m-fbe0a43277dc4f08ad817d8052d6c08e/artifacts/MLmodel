@@ -1,0 +1,30 @@
+artifact_path: /Users/huzaifamahmood/Desktop/projects/MLOPS/Wine Quality Test (MLFlow
+  Integration)/mlruns/1/models/m-fbe0a43277dc4f08ad817d8052d6c08e/artifacts
+flavors:
+  python_function:
+    data: data
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.tensorflow
+    python_version: 3.12.12
+  tensorflow:
+    code: null
+    data: data
+    keras_version: 2.18.0
+    model_type: keras
+    save_format: tf
+is_signature_from_type_hint: false
+mlflow_version: 3.8.1
+model_id: m-fbe0a43277dc4f08ad817d8052d6c08e
+model_size_bytes: 28724
+model_uuid: m-fbe0a43277dc4f08ad817d8052d6c08e
+prompts: null
+run_id: 5ec4ee9237584f09a9e641fc301a308e
+signature:
+  inputs: '[{"type": "tensor", "tensor-spec": {"dtype": "float32", "shape": [-1, 11]}}]'
+  outputs: '[{"type": "tensor", "tensor-spec": {"dtype": "float32", "shape": [-1,
+    1]}}]'
+  params: null
+type_hint_from_example: false
+utc_time_created: '2026-01-14 09:21:24.047783'
